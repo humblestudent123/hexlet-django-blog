@@ -1,19 +1,21 @@
+<!--{% load bootstrap4 %}-->
+<!--{% load i18n %}-->
+<!--{% get_current_language as LANGUAGE_CODE %}-->
 <!doctype html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
-</head>
-<body>
-
-
-<h1>О блоге</h1>
-<p>Эксперименты с Djnago на Хекслете</p>
-
-
-
-</body>
+<html lang="{{ LANGUAGE_CODE }}">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Django | About</title>
+        {% bootstrap_css %}
+        {% bootstrap_javascript jquery=True %}
+    </head>
+    <body>
+        <div class="container mt-4">
+            <!-- BEGIN (write your solution here) -->
+            <h1>О блоге</h1>
+            <p>Эксперименты с Django на Хекслете</p>
+            <!-- END -->
+        </div>
+    </body>
 </html>
